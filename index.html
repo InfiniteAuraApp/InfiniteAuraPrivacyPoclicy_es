@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Política de Privacidad — Infinite Aura</title>
+
+  <!-- App / Site Icon (Infinite Aura) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_es/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_es/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_es/favicon-16x16.png">
+  <link rel="shortcut icon" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_es/favicon.ico">
+
+  <meta name="theme-color" content="#0b0c10">
+  <meta name="msapplication-TileColor" content="#0b0c10">
+
+  <style>
+    :root{
+      --bg: #0b0c10;
+      --surface: rgba(255,255,255,.05);
+      --surface2: rgba(255,255,255,.08);
+      --text: rgba(255,255,255,.93);
+      --muted: rgba(255,255,255,.72);
+      --border: rgba(255,255,255,.12);
+      --accent: #7c5cff;
+      --accent2: #25d366;
+      --shadow: 0 16px 40px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1120px;
+
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+
+      --pad: clamp(14px, 1.6vw, 22px);
+      --gap: clamp(12px, 1.4vw, 18px);
+    }
+
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg: #f6f7fb;
+        --surface: rgba(0,0,0,.045);
+        --surface2: rgba(0,0,0,.065);
+        --text: rgba(0,0,0,.92);
+        --muted: rgba(0,0,0,.64);
+        --border: rgba(0,0,0,.12);
+        --shadow: 0 14px 34px rgba(0,0,0,.12);
+      }
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    html{ scroll-behavior:smooth; }
+
+    body{
+      margin:0;
+      font-family: var(--sans);
+      color: var(--text);
+      line-height: 1.9;
+      background:
+        radial-gradient(900px 650px at 15% -10%, rgba(124,92,255,.30), transparent 60%),
+        radial-gradient(800px 600px at 100% 10%, rgba(37,211,102,.16), transparent 60%),
+        var(--bg);
+    }
+
+    a{ color: var(--accent); text-decoration:none; }
+    a:hover{ text-decoration:underline; }
+
+    /* Accessibility */
+    :focus-visible{
+      outline: 3px solid rgba(124,92,255,.55);
+      outline-offset: 3px;
+      border-radius: 12px;
+    }
+
+    .skip{
+      position:absolute;
+      top:-60px;
+      left:16px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      padding:10px 12px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      transition: top .2s ease;
+      z-index: 50;
+    }
+    .skip:focus{ top: 14px; }
+
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px 16px 70px;
+    }
+
+    header.hero{
+      border: 1px solid var(--border);
+      border-radius: calc(var(--radius) + 8px);
+      background:
+        linear-gradient(135deg, rgba(124,92,255,.22), rgba(255,255,255,.03));
+      box-shadow: var(--shadow);
+      padding: calc(var(--pad) + 6px);
+      position: relative;
+      overflow: hidden;
+    }
+    header.hero::after{
+      content:"";
+      position:absolute;
+      inset:-60px -70px auto auto;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.26), transparent 55%);
+      transform: rotate(18deg);
+      pointer-events:none;
+      filter: blur(.2px);
+    }
+
+    .brand{
+      display:flex;
+      gap: 14px;
+      align-items:flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .brand h1{
+      margin: 0;
+      font-size: clamp(22px, 2.6vw, 36px);
+      letter-spacing: .2px;
+      line-height: 1.25;
+    }
+
+    .meta{
+      display:flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items:center;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .pill{
+      display:inline-flex;
+      gap: 8px;
+      align-items:center;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255,255,255,.03);
+      white-space: nowrap;
+      backdrop-filter: blur(8px);
+    }
+
+    .btnRow{
+      display:flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items:center;
+      margin-top: 4px;
+    }
+
+    button{
+      font-family: inherit;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: transform .12s ease, background .12s ease, border-color .12s ease;
+      backdrop-filter: blur(8px);
+    }
+    button:hover{
+      background: rgba(255,255,255,.08);
+      border-color: rgba(255,255,255,.18);
+      transform: translateY(-1px);
+    }
+    button:active{ transform: translateY(0); }
+
+    .muted{ color: var(--muted); }
+    .small{ font-size: 13px; color: var(--muted); }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: var(--gap);
+      margin-top: var(--gap);
+      align-items:start;
+    }
+    @media (min-width: 980px){
+      .grid{ grid-template-columns: 360px 1fr; }
+    }
+
+    .card{
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+    }
+
+    .card-h{
+      padding: 14px 14px 12px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255,255,255,.02);
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-h h2{
+      margin: 0;
+      font-size: 16px;
+      color: var(--text);
+      letter-spacing: .2px;
+    }
+
+    .card-b{ padding: 14px; }
+
+    /* TOC */
+    .tocWrap{
+      position: relative;
+    }
+
+    @media (min-width: 980px){
+      .tocWrap{
+        position: sticky;
+        top: 18px;
+        max-height: calc(100vh - 36px);
+        overflow: auto;
+        scrollbar-width: thin;
+      }
+    }
+
+    .toc a{
+      display:flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      color: var(--text);
+      border: 1px solid transparent;
+      transition: background .12s ease, border-color .12s ease, transform .12s ease;
+    }
+    .toc a:hover{
+      background: var(--surface2);
+      border-color: var(--border);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+    .toc a.active{
+      background: rgba(124,92,255,.16);
+      border-color: rgba(124,92,255,.35);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.10) inset;
+    }
+
+    /* Content */
+    main article{
+      padding: 16px;
+    }
+
+    /* Readability: max text width inside article */
+    .prose{
+      max-width: 78ch;
+      margin-inline: auto;
+      padding-bottom: 4px;
+    }
+
+    /* ========== Policy Accordion Sections ========== */
+    details.policy-sec{
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border);
+      scroll-margin-top: 96px;
+    }
+
+    details.policy-sec:last-child{
+      border-bottom: none;
+      padding-bottom: 6px;
+    }
+
+    details.policy-sec > summary{
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+
+      padding: 12px 12px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      transition: background .12s ease, transform .12s ease, border-color .12s ease;
+    }
+
+    details.policy-sec > summary:hover{
+      background: var(--surface2);
+      border-color: rgba(255,255,255,.18);
+      transform: translateY(-1px);
+    }
+
+    details.policy-sec > summary::-webkit-details-marker{ display:none; }
+
+    details.policy-sec > summary .title{
+      font-size: clamp(18px, 1.5vw, 20px);
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: .15px;
+      margin: 0;
+    }
+
+    details.policy-sec > summary::after{
+      content: "▾";
+      font-size: 18px;
+      opacity: .8;
+      transform: translateY(-1px);
+      transition: transform .14s ease;
+    }
+
+    details.policy-sec[open] > summary{
+      background: rgba(124,92,255,.10);
+      border-color: rgba(124,92,255,.35);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.10) inset;
+      transform: none;
+    }
+
+    details.policy-sec[open] > summary::after{
+      transform: rotate(180deg);
+    }
+
+    details.policy-sec .sec-body{
+      padding: 12px 4px 6px;
+    }
+
+    h3{
+      margin: 0 0 10px;
+      font-size: clamp(18px, 1.5vw, 20px);
+      line-height: 1.35;
+      letter-spacing: .15px;
+    }
+
+    p{ margin: 0 0 10px; }
+
+    ul,ol{
+      margin: 10px 0;
+      padding: 0 0 0 18px;
+    }
+    li{ margin: 8px 0; }
+
+    code{
+      font-family: var(--mono);
+      font-size: 0.92em;
+      padding: 2px 6px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      direction: ltr;
+      unicode-bidi: plaintext;
+    }
+
+    .callout{
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin: 12px 0;
+    }
+    .callout strong{ display:block; margin-bottom: 6px; }
+
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size: 13px;
+      margin: 4px 6px 4px 0;
+      white-space: nowrap;
+    }
+    .badge i{
+      width: 10px; height: 10px; border-radius: 999px; display:inline-block;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.16);
+    }
+    .badge.ok i{ background: #25d366; box-shadow: 0 0 0 4px rgba(37,211,102,.15); }
+    .badge.warn i{ background: #ffb020; box-shadow: 0 0 0 4px rgba(255,176,32,.15); }
+    .badge.bad i{ background: #ff4d4f; box-shadow: 0 0 0 4px rgba(255,77,79,.15); }
+
+    /* Inner details only (not policy sections) */
+    .prose details:not(.policy-sec){
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      padding: 10px 12px;
+      margin: 12px 0;
+    }
+    .prose details[open]:not(.policy-sec){
+      background: rgba(255,255,255,.04);
+    }
+    .prose details:not(.policy-sec) > summary{
+      cursor:pointer;
+      font-weight: 700;
+      color: var(--text);
+      list-style: none;
+    }
+    .prose details:not(.policy-sec) > summary::-webkit-details-marker{ display:none; }
+
+    .hr{
+      height: 1px;
+      background: var(--border);
+      margin: 12px 0;
+    }
+
+    .footer{
+      margin-top: var(--gap);
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size: 14px;
+      backdrop-filter: blur(10px);
+    }
+
+    /* Mobile TOC (optional collapsible wrapper) */
+    .tocMobile{
+      display:none;
+    }
+    @media (max-width: 979px){
+      .tocMobile{ display:block; margin-top: var(--gap); }
+      .tocDesktop{ display:none; }
+      main article{ padding: 14px; }
+    }
+
+    /* Print */
+    @media print{
+      body{ background:#fff; color:#000; }
+      .card, header.hero, .footer{ box-shadow:none; }
+      a{ color:#000; text-decoration: underline; }
+      .btnRow, .skip{ display:none; }
+      .tocDesktop{ display:none; }
+      .tocMobile{ display:none; }
+      .prose{ max-width: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      html{ scroll-behavior:auto; }
+      button, .toc a{ transition:none; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#content">Saltar al contenido</a>
+
+  <div class="wrap">
+    <header class="hero">
+      <div class="brand">
+        <div>
+          <h1>Política de Privacidad — Infinite Aura</h1>
+          <div class="meta">
+            <span class="pill">Última actualización: <strong id="lastUpdated">25 de diciembre de 2025</strong></span>
+          </div>
+        </div>
+
+        <div class="btnRow">
+          <button type="button" onclick="window.print()">Imprimir / Guardar como PDF</button>
+          <button type="button" onclick="toggleAll(true)">Abrir todas las secciones</button>
+          <button type="button" onclick="toggleAll(false)">Cerrar todas las secciones</button>
+        </div>
+      </div>
+
+      <p class="muted" style="margin-top:12px">
+        Esta política explica cómo la aplicación <strong>Infinite Aura</strong> recopila, utiliza y protege tus datos.
+        Está diseñada para ser clara y comprensible y, en la medida de lo posible, alineada con los requisitos de la
+        Ley de Protección de Datos Personales de Jordania N.º 24 de 2023 (en vigor desde el 17 de marzo de 2024).
+      </p>
+    </header>
+
+    <!-- Mobile TOC -->
+    <details class="card tocMobile">
+      <summary class="card-h" style="user-select:none">
+        <h2 style="margin:0; font-size:16px">Índice rápido</h2>
+        <span class="small">Toca para abrir</span>
+      </summary>
+      <div class="card-b toc" id="tocMobile">
+        <a href="#s1">1) ¿Quiénes somos y quién es el “Responsable del tratamiento”?</a>
+        <a href="#s2">2) Alcance de esta política y definiciones clave</a>
+        <a href="#s3">3) Datos que recopilamos (en detalle)</a>
+        <a href="#s3a">3-A) Documentos de verificación y cumplimiento del centro</a>
+        <a href="#s4">4) ¿Por qué tratamos tus datos? (finalidades)</a>
+        <a href="#s5">5) Base legal para el tratamiento (Jordania)</a>
+        <a href="#s6">6) Datos sensibles y datos de menores</a>
+        <a href="#s7">7) Cifrado y seguridad (E2EE)</a>
+        <a href="#s8">8) Compartición de datos y ¿quién puede acceder?</a>
+        <a href="#s8a">8-A) Proveedores de servicios (encargados) y compartición de datos</a>
+        <a href="#s9">9) Notificaciones, FCM y comunicaciones</a>
+        <a href="#s10">10) Ubicación y Google Maps</a>
+        <a href="#s11">11) Conservación y eliminación de datos</a>
+        <a href="#s12">12) Tus derechos según la ley jordana</a>
+        <a href="#s13">13) Transferencias internacionales de datos (fuera de Jordania)</a>
+        <a href="#s13a">13-A) Usuarios fuera de Jordania (alcance internacional)</a>
+        <a href="#s14">14) Cómo contactarnos (quejas y solicitudes)</a>
+        <a href="#s15">15) Cambios en la política</a>
+      </div>
+    </details>
+
+    <div class="grid">
+      <!-- Desktop TOC -->
+      <aside class="card tocDesktop">
+        <div class="card-h">
+          <h2>Índice rápido</h2>
+          <span class="small">Haz clic para ir</span>
+        </div>
+        <div class="card-b toc tocWrap" id="toc">
+          <a href="#s1">1) ¿Quiénes somos y quién es el “Responsable del tratamiento”?</a>
+          <a href="#s2">2) Alcance de esta política y definiciones clave</a>
+          <a href="#s3">3) Datos que recopilamos (en detalle)</a>
+          <a href="#s3a">3-A) Documentos de verificación y cumplimiento del centro</a>
+          <a href="#s4">4) ¿Por qué tratamos tus datos? (finalidades)</a>
+          <a href="#s5">5) Base legal para el tratamiento (Jordania)</a>
+          <a href="#s6">6) Datos sensibles y datos de menores</a>
+          <a href="#s7">7) Cifrado y seguridad (E2EE)</a>
+          <a href="#s8">8) Compartición de datos y ¿quién puede acceder?</a>
+          <a href="#s8a">8-A) Proveedores de servicios (encargados) y compartición de datos</a>
+          <a href="#s9">9) Notificaciones, FCM y comunicaciones</a>
+          <a href="#s10">10) Ubicación y Google Maps</a>
+          <a href="#s11">11) Conservación y eliminación de datos</a>
+          <a href="#s12">12) Tus derechos según la ley jordana</a>
+          <a href="#s13">13) Transferencias internacionales de datos (fuera de Jordania)</a>
+          <a href="#s13a">13-A) Usuarios fuera de Jordania (alcance internacional)</a>
+          <a href="#s14">14) Cómo contactarnos (quejas y solicitudes)</a>
+          <a href="#s15">15) Cambios en la política</a>
+        </div>
+      </aside>
+
+      <!-- CONTENT -->
+      <main class="card" id="content">
+        <div class="card-h">
+          <h2>Texto de la política</h2>
+        </div>
+
+        <article>
+          <div class="prose">
+
+<!-- ===================== POLICY SECTIONS (Accordion) ===================== -->
+<details class="policy-sec" id="s1">
+  <summary><span class="title">1) ¿Quiénes somos y quién es el “Responsable del tratamiento”?</span></summary>
+  <div class="sec-body">
+    <p>
+      <strong>Infinite Aura</strong> (la “Aplicación”) es un sistema inteligente que apoya el cribado preliminar del autismo y la gestión
+      de sesiones, terapias, reservas y comunicación entre las partes (tutor, centro, entrenador, administración).
+    </p>
+    <div class="callout">
+      <strong>Responsable del tratamiento:</strong>
+      <p class="muted" style="margin:0">
+        <strong>Infinite Aura</strong><br/>
+        Dirección: <strong>Jordania — Gobernación de Aqaba</strong><br/>
+        Correo de privacidad: <strong>app.asd.cure@gmail.com</strong><br/>
+        Teléfono/WhatsApp: <strong style="direction: ltr; text-align: left;">+962 77 735 2268</strong>
+      </p>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s2">
+  <summary><span class="title">2) Alcance de esta política y definiciones clave</span></summary>
+  <div class="sec-body">
+    <p>Esta política se aplica a:</p>
+    <ul>
+      <li>La aplicación móvil Infinite Aura (Android/iOS) y cualquier interfaz relacionada.</li>
+      <li>Los datos creados dentro de la aplicación o enviados a través del soporte.</li>
+    </ul>
+
+    <details>
+      <summary>Definiciones rápidas</summary>
+      <div class="hr"></div>
+      <ul>
+        <li><strong>Datos personales:</strong> Cualquier información que identifique a una persona física directa o indirectamente (p. ej., nombre, correo, ubicación…).</li>
+        <li><strong>Datos sensibles:</strong> Incluyen datos de salud/condición física o mental, datos biométricos, etc.</li>
+        <li><strong>Usuario:</strong> Tutor / Centro / Entrenador / Admin / Subadmin.</li>
+        <li><strong>Individuo:</strong> El niño/persona para quien se registran sesiones y resultados en la aplicación.</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s3">
+  <summary><span class="title">3) Datos que recopilamos</span></summary>
+  <div class="sec-body">
+    <p><span class="badge"><i></i>Cuenta de usuario</span></p>
+    <ul>
+      <li><strong>Datos de registro/inicio de sesión:</strong> Correo electrónico, contraseña (gestionados vía Firebase Auth) y/o verificación OTP por correo.</li>
+      <li><strong>Datos de contacto opcionales:</strong> Número de teléfono (para verificación SMS), país/código de país, idioma preferido.</li>
+      <li><strong>Rol y permisos:</strong> Tutor / Centro / Entrenador / Admin / Subadmin.</li>
+    </ul>
+
+    <p><span class="badge warn"><i></i>Perfil del individuo (niño/persona)</span></p>
+    <ul>
+      <li>Nombre y apellidos, género, fecha de nacimiento (opcional según el uso), notas.</li>
+      <li>Foto de perfil del individuo (opcional) cargada en el almacenamiento en la nube.</li>
+      <li>Datos del tutor dentro del perfil del individuo (opcional): nombre / parentesco / correo.</li>
+      <li>Datos de programación: hora de la próxima sesión y recordatorio previo (al usar recordatorios).</li>
+    </ul>
+
+    <p><span class="badge bad"><i></i>Sesiones y resultados de “cribado/seguimiento”</span></p>
+    <ul>
+      <li>Foto de la sesión (se usa para análisis en el dispositivo y luego se carga <strong>cifrada</strong> al almacenamiento).</li>
+      <li>Respuestas del cuestionario/actividades almacenadas <strong>cifradas</strong> en la base de datos.</li>
+      <li>Puntuaciones/indicadores (p. ej., photo_score / questionnaire_score / combined_score…)</li>
+    </ul>
+
+    <p><span class="badge"><i></i>Reservas y comunicación con centros</span></p>
+    <ul>
+      <li>Solicitud de reserva: nombre del tutor, correo, texto del mensaje, hora preferida y hora final de la cita al aprobar/reprogramar.</li>
+      <li>Estado de la solicitud: pending / approved / rejected / rescheduled y motivo de rechazo cuando corresponda.</li>
+    </ul>
+
+    <p><span class="badge"><i></i>Notificaciones</span></p>
+    <ul>
+      <li>Tokens del dispositivo de Firebase Cloud Messaging (FCM) para entregar notificaciones.</li>
+      <li>Registro de notificaciones dentro de la aplicación (título/cuerpo/hora/enlace interno) si está habilitado.</li>
+    </ul>
+
+    <p><span class="badge"><i></i>Datos públicos del centro (Directorio de centros)</span></p>
+    <ul>
+      <li>Descripción del centro, dirección, días/horas de trabajo, número de teléfono, enlace del sitio web y enlace de Google Maps.</li>
+      <li>Estos datos aparecen públicamente en el “Directorio de centros” cuando el centro decide publicarlos.</li>
+    </ul>
+
+    <details>
+      <summary>¿Recopilamos “datos del dispositivo”, “analíticas” o “anuncios”?</summary>
+      <div class="hr"></div>
+      <p class="muted">
+        No mostramos anuncios en la aplicación de forma predeterminada y no vendemos tus datos. Los sistemas operativos/tiendas de aplicaciones
+        pueden recopilar datos técnicos estándar (como tipo de dispositivo/versión del sistema) con fines de seguridad y funcionamiento.
+      </p>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s3a">
+  <summary><span class="title">3-A) Documentos de verificación y cumplimiento del centro</span></summary>
+  <div class="sec-body">
+    <p>
+      Al registrar una cuenta de “Centro” o cuando se solicita una reverificación, podemos pedir al centro que cargue documentos
+      que prueben su identidad/licencia con fines de verificación y cumplimiento (p. ej., licencia/registro/documentos oficiales,
+      según el caso).
+    </p>
+
+    <div class="callout">
+      <strong>¿Qué puede incluir este tipo de datos?</strong>
+      <ul class="muted" style="margin:0; padding-left:18px">
+        <li>Imágenes/archivos de documentos oficiales cargados por el centro para la verificación.</li>
+        <li>Metadatos operativos relacionados con el documento (nombre del archivo, tipo, tamaño, hora de carga y estado de verificación).</li>
+      </ul>
+    </div>
+
+    <div class="callout">
+      <strong>¿Quién puede acceder?</strong>
+      <p class="muted" style="margin:0">
+        El acceso está restringido a la cuenta del centro y a cuentas administrativas autorizadas dentro del sistema
+        (como admin/subadmin según permisos) para la revisión y decisiones de verificación.
+      </p>
+    </div>
+
+    <p class="muted">
+      Conservamos los documentos de verificación durante el tiempo necesario para la verificación o el cumplimiento. Pueden eliminarse o reemplazarse
+      tras la aprobación, al volver a cargarse o al eliminarse la cuenta, sujeto a obligaciones legales de conservación (si las hubiera).
+    </p>
+  </div>
+</details>
+
+<details class="policy-sec" id="s4">
+  <summary><span class="title">4) ¿Por qué tratamos tus datos? (finalidades)</span></summary>
+  <div class="sec-body">
+    <ul>
+      <li>Crear cuentas, iniciar sesión y verificación (correo/OTP/teléfono).</li>
+      <li>Gestionar perfiles de individuos, sesiones, resultados y hacer seguimiento del progreso a lo largo del tiempo.</li>
+      <li>Enviar notificaciones operativas: recordatorio de sesión, actualizaciones del estado de reserva, compartición de individuo, etc.</li>
+      <li>Habilitar el Directorio de centros, reservas y comunicación directa.</li>
+      <li>Proteger contra abusos, investigar fallos y mejorar el rendimiento.</li>
+      <li>Cumplir requisitos legales/regulatorios cuando sea necesario.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="policy-sec" id="s5">
+  <summary><span class="title">5) Base legal para el tratamiento (Jordania)</span></summary>
+  <div class="sec-body">
+    <p>
+      Según la Ley de Protección de Datos Personales de Jordania N.º 24 de 2023, el tratamiento se basa principalmente en el
+      <strong>consentimiento previo</strong> del titular de los datos, salvo que la ley permita excepciones específicas.
+    </p>
+    <div class="callout">
+      <strong>Cómo aplicamos esto en la práctica dentro de la aplicación:</strong>
+      <ul class="muted" style="margin:0; padding-left:18px">
+        <li>Proporcionas datos de forma voluntaria (crear cuenta / añadir un individuo / subir una foto / enviar una solicitud de reserva).</li>
+        <li>Los permisos del sistema (cámara/ubicación/notificaciones) solo funcionan tras tu consentimiento en el dispositivo.</li>
+        <li>Puedes retirar el consentimiento desactivando permisos o solicitando eliminación (ver “Derechos”).</li>
+      </ul>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s6">
+  <summary><span class="title">6) Datos sensibles y datos de menores</span></summary>
+  <div class="sec-body">
+    <p>
+      La aplicación trata datos que pueden considerarse “sensibles” porque se relacionan con la salud/condición mental y pueden implicar
+      datos biométricos (como una imagen facial usada para análisis en el dispositivo).
+    </p>
+    <p class="muted">
+      El uso de la aplicación para añadir datos de un niño/menor debe realizarlo un tutor legal/padre o con su consentimiento.
+      No buscamos recopilar datos directamente de niños sin supervisión del tutor.
+    </p>
+
+    <details open>
+      <summary>Nuestros compromisos respecto a menores / personas sin capacidad legal</summary>
+      <div class="hr"></div>
+      <ul>
+        <li>Asumimos que el tutor es quien crea el perfil y consiente la introducción de los datos del menor en la aplicación.</li>
+        <li>Restringimos la compartición del perfil y resultados del menor a las partes vinculadas en la aplicación (tutor/centro/entrenador) bajo permisos claros.</li>
+        <li>El tutor puede solicitar acceso/edición/eliminación en cualquier momento.</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s7">
+  <summary><span class="title">7) Cifrado y seguridad (E2EE)</span></summary>
+  <div class="sec-body">
+    <p>
+      Parte del contenido en Infinite Aura es altamente sensible (foto de sesión y respuestas del cuestionario).
+      Por ello aplicamos <strong>Cifrado de extremo a extremo (E2EE)</strong> a estas partes específicas:
+    </p>
+
+    <div class="callout">
+      <strong>Cómo funciona el cifrado en la aplicación (resumen técnico claro):</strong>
+      <ul class="muted" style="margin:0; padding-left:18px">
+        <li>Se genera una <strong>clave de datos única por sesión</strong> (32 bytes).</li>
+        <li>Ciframos las “respuestas del cuestionario” y la “foto de sesión” en tu dispositivo antes de subirlas, usando AES-GCM.</li>
+        <li>La clave de sesión se “envuelve” por destinatario autorizado (tutor/entrenador/centro…) y se almacena en <code>session.e2ee.wrapped_keys</code>.</li>
+        <li>Si un destinatario aún no tiene claves disponibles, se incluye en <code>pending_uids</code> para completar el envoltorio más tarde.</li>
+      </ul>
+    </div>
+
+    <p class="muted">
+      Este diseño significa que el almacenamiento en la nube y la base de datos conservan <strong>datos cifrados</strong>, y el descifrado ocurre
+      en los dispositivos que poseen las claves correctas y dentro de los permisos basados en roles de la aplicación.
+    </p>
+
+    <details>
+      <summary>¿Almacenamos algo relacionado con las claves?</summary>
+      <div class="hr"></div>
+      <p class="muted">
+        Para garantizar el acceso continuado a datos cifrados entre dispositivos (según la configuración de la cuenta), el sistema conserva materiales/copias
+        <strong>cifrados</strong> relacionados con claves de cifrado dentro de la cuenta del usuario. Estos datos solo se usan para habilitar funciones de cifrado
+        (como recuperación/sincronización) bajo controles de acceso y permisos.
+      </p>
+    </details>
+
+    <details>
+      <summary>¿Qué ocurre con la “foto del rostro del menor”? ¿La almacenamos?</summary>
+      <div class="hr"></div>
+      <p class="muted">
+        La aplicación analiza la imagen en el dispositivo para extraer indicadores (como sonrisa/dirección del rostro) y convertirlos en una “puntuación”.
+        Luego — si decides guardar la sesión — la imagen se sube como parte de los datos de la sesión <strong>cifrada</strong> (no pública).
+      </p>
+    </details>
+
+    <p>
+      <span class="badge ok"><i></i>Medidas de seguridad adicionales</span>
+      <span class="badge"><i></i>Controles de acceso por rol</span>
+      <span class="badge"><i></i>Reglas de acceso (Firestore/Storage Rules)</span>
+    </p>
+  </div>
+</details>
+
+<details class="policy-sec" id="s8">
+  <summary><span class="title">8) Compartición de datos y ¿quién puede acceder?</span></summary>
+  <div class="sec-body">
+    <p>La aplicación tiene múltiples roles. El acceso depende del rol y la vinculación/compartición:</p>
+    <ul>
+      <li><strong>Tutor:</strong> Gestiona individuos vinculados y envía solicitudes de reserva a centros.</li>
+      <li><strong>Centro:</strong> Gestiona individuos del centro y sus sesiones, recibe solicitudes de reserva y aprueba/rechaza/reprograma.</li>
+      <li><strong>Entrenador:</strong> Accede a individuos vinculados dentro del alcance y realiza sesiones según permisos.</li>
+      <li><strong>Admin/Subadmin:</strong> Permisos administrativos (con restricciones como limitación por país para subadmin, según la aplicación).</li>
+    </ul>
+
+    <div class="callout">
+      <strong>¿Cuándo compartimos tus datos con un tercero?</strong>
+      <p class="muted" style="margin:0">
+        Por lo general, no compartimos tus datos fuera del ecosistema de la aplicación excepto para prestar el servicio (alojamiento/notificaciones),
+        cuando tú lo solicites (p. ej., compartir un perfil con un centro específico) o cuando sea legalmente requerido.
+      </p>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s8a">
+  <summary><span class="title">8-A) Proveedores de servicios (encargados) y compartición de datos</span></summary>
+  <div class="sec-body">
+    <p>
+      Para prestar y operar la aplicación de forma segura, usamos proveedores de servicios (encargados) que tratan datos limitados en nuestro nombre,
+      bajo nuestras instrucciones y solo con fines operativos.
+    </p>
+
+    <div class="callout">
+      <strong>Proveedores de servicios utilizados:</strong>
+      <ul class="muted" style="margin:0; padding-left:18px">
+        <li>Servicios de Google/Firebase (como autenticación, base de datos, almacenamiento en la nube, notificaciones vía FCM y funciones de servidor cuando sea necesario).</li>
+      </ul>
+    </div>
+
+    <p class="muted">
+      No vendemos tus datos. La compartición de datos ocurre solo para prestar el servicio, por tu solicitud dentro de la aplicación (p. ej., compartir con un centro)
+      o cuando sea legalmente requerido.
+    </p>
+  </div>
+</details>
+
+<details class="policy-sec" id="s9">
+  <summary><span class="title">9) Notificaciones, FCM y comunicaciones</span></summary>
+  <div class="sec-body">
+    <p>
+      Para enviar notificaciones (como recordatorios de sesión o actualizaciones del estado de una reserva), usamos Firebase Cloud Messaging (FCM).
+      Esto requiere almacenar un “token del dispositivo” vinculado a tu cuenta en la base de datos.
+    </p>
+    <p class="muted">
+      Conservamos un registro de notificaciones en la aplicación (título/cuerpo/hora/enlace interno) para mostrarlas más tarde dentro de tu cuenta.
+    </p>
+    <p class="muted">
+      Algunas notificaciones pueden incluir datos operativos necesarios para abrir la pantalla correcta (como un ID de solicitud de reserva o de sesión),
+      y no usamos notificaciones para publicidad ni para seguimiento publicitario.
+    </p>
+
+    <details>
+      <summary>¿Cómo detener las notificaciones?</summary>
+      <div class="hr"></div>
+      <ul>
+        <li>Desde la configuración del dispositivo: desactiva las notificaciones de la aplicación.</li>
+        <li>Dentro de la aplicación: puede solicitar volver a vincular el token tras cambios en la configuración del sistema.</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s10">
+  <summary><span class="title">10) Ubicación y Google Maps</span></summary>
+  <div class="sec-body">
+    <p>
+      La opción de ubicación se usa — si el centro lo elige — para completar automáticamente un enlace de Google Maps en la página pública del centro.
+      Si otorgas permiso, obtenemos coordenadas y las convertimos en un enlace de Maps.
+    </p>
+    <div class="callout">
+      <strong>Importante:</strong>
+      <p class="muted" style="margin:0">
+        Publicar un enlace de Google Maps en la página pública del centro puede revelar coordenadas dentro del enlace si el centro lo publica públicamente.
+        Puedes dejar este campo vacío o proporcionar un enlace general que no incluya coordenadas precisas.
+      </p>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s11">
+  <summary><span class="title">11) Conservación y eliminación de datos</span></summary>
+  <div class="sec-body">
+    <ul>
+      <li><strong>Cuenta de usuario:</strong> Se conserva mientras la cuenta permanezca activa o hasta que solicites su eliminación.</li>
+      <li><strong>Individuos y sesiones:</strong> Se conservan mientras sea necesario para seguir el progreso o hasta que solicites su eliminación.</li>
+      <li><strong>Reservas:</strong> Se conservan para fines de registro operativo y luego pueden eliminarse/archivarse (según configuración de la app/admin).</li>
+      <li><strong>Tokens FCM:</strong> Pueden eliminarse al cerrar sesión/cambiar de dispositivo o a tu solicitud.</li>
+    </ul>
+
+    <details>
+      <summary>Eliminación final: ¿qué se elimina inmediatamente vs. qué puede tardar?</summary>
+      <div class="hr"></div>
+      <p class="muted">
+        Cuando solicitas la eliminación de una cuenta o de datos específicos, trabajamos para eliminarlos de la base de datos y de los archivos almacenados
+        dentro de las capacidades del sistema. Algunos registros pueden tardar en eliminarse por completo (p. ej., archivos almacenados o copias técnicas, si existieran)
+        o podemos conservar registros mínimos por cumplimiento o para prevenir abusos si la ley lo exige.
+      </p>
+      <ul class="muted">
+        <li><strong>Eliminación de cuenta:</strong> Incluye desactivar/eliminar los datos de la cuenta según los procedimientos del sistema.</li>
+        <li><strong>Eliminación de perfil/sesión:</strong> Incluye eliminar registros relacionados cuando sea posible, y puede incluir la eliminación de archivos del almacenamiento.</li>
+        <li><strong>Excepciones:</strong> Podemos conservar un conjunto mínimo de registros cuando exista una obligación legal o una razón legítima de seguridad/operación.</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s12">
+  <summary><span class="title">12) Tus derechos según la ley jordana</span></summary>
+  <div class="sec-body">
+    <p>
+      Los resúmenes de la ley jordana indican que los titulares de datos pueden tener derechos como: acceso, retirar el consentimiento, corregir/actualizar datos,
+      solicitar eliminación (“derecho al olvido”), oponerse al tratamiento/perfilado, obtener una copia/transferencia e informar sobre una violación de datos.
+    </p>
+    <div class="callout">
+      <strong>Cómo ejercer tus derechos en Infinite Aura:</strong>
+      <ol class="muted" style="margin:0; padding-left:18px">
+        <li>Envíanos un correo a: <strong>app.asd.cure@gmail.com</strong> con el asunto: “Solicitud de derechos de datos — Infinite Aura”.</li>
+        <li>Indica el tipo de solicitud: acceso / edición / eliminación / transferencia / retirar consentimiento…</li>
+        <li>Incluye prueba de titularidad de la cuenta (p. ej., correo de la cuenta o número de teléfono registrado) para proteger tus datos.</li>
+        <li>Responderemos en un plazo razonable según el tamaño/complexidad de la solicitud y según lo exija la ley.</li>
+      </ol>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s13">
+  <summary><span class="title">13) Transferencias internacionales de datos (fuera de Jordania)</span></summary>
+  <div class="sec-body">
+    <p>Los datos de la aplicación se alojan usando servicios en la nube (Firebase/Google Cloud).</p>
+    <details>
+      <summary>Lo que hacemos para reducir riesgos de transferencia</summary>
+      <div class="hr"></div>
+      <ul>
+        <li>Usamos la cantidad mínima de datos necesaria para prestar el servicio.</li>
+        <li>Aplicamos cifrado de extremo a extremo para el contenido sensible de sesiones, para que permanezca ilegible incluso al alojarse.</li>
+        <li>Monitoreamos actualizaciones regulatorias en Jordania (como regulaciones de la Unidad de Protección de Datos Personales).</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s13a">
+  <summary><span class="title">13-A) Usuarios fuera de Jordania (alcance internacional)</span></summary>
+  <div class="sec-body">
+    <p>
+      Somos un responsable del tratamiento con sede en el Reino Hachemita de Jordania y cumplimos con la Ley de Protección de Datos Personales de Jordania.
+      Dependiendo de tu lugar de residencia, también pueden aplicarse leyes adicionales de privacidad (como leyes de la UE u otras leyes locales).
+    </p>
+    <p class="muted">
+      Si en tu jurisdicción se aplican requisitos obligatorios sobre derechos de privacidad o tratamiento, los atenderemos según corresponda
+      y en la medida de lo posible dadas las características del servicio.
+    </p>
+  </div>
+</details>
+
+<details class="policy-sec" id="s14">
+  <summary><span class="title">14) Cómo contactarnos (quejas y solicitudes)</span></summary>
+  <div class="sec-body">
+    <div class="callout">
+      <strong>Canales oficiales de contacto:</strong>
+      <p class="muted" style="margin:0">
+        Correo de privacidad: <strong>app.asd.cure@gmail.com</strong><br/>
+        Soporte general: <strong>app.asd.cure@gmail.com</strong><br/>
+        Dirección: <strong>Jordania — Gobernación de Aqaba</strong>
+      </p>
+    </div>
+    <p class="muted">
+      Si tienes una queja de privacidad o seguridad, incluye: (tipo de cuenta, descripción del problema, fecha/hora, capturas de pantalla si están disponibles).
+    </p>
+    <div class="callout">
+      <strong>Solicitudes de eliminación de datos/cuenta:</strong>
+      <p class="muted" style="margin:0">
+        Para solicitar la eliminación de una cuenta o datos específicos, envíanos un correo a <strong>app.asd.cure@gmail.com</strong> con el asunto:
+        <strong>Solicitud de eliminación de datos — Infinite Aura</strong>, e incluye el correo de tu cuenta/número de teléfono registrado para verificación.
+      </p>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s15">
+  <summary><span class="title">15) Cambios en la política</span></summary>
+  <div class="sec-body">
+    <p>
+      Podemos actualizar esta política cuando añadamos nuevas funciones (como analíticas, integraciones externas o cambios legales).
+      Cuando la actualicemos, cambiaremos la fecha de “Última actualización” en la parte superior y podremos enviar un aviso dentro de la aplicación cuando sea necesario.
+    </p>
+  </div>
+</details>
+<!-- ===================== END POLICY SECTIONS ===================== -->
+
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <div class="footer">
+      <strong>Apéndice (breve transparencia técnica):</strong>
+      <p class="muted" style="margin-top:8px">
+        Esta política se redactó para coincidir con el funcionamiento de Infinite Aura (cifrado de extremo a extremo para sesiones, rutas de almacenamiento y tokens de FCM),
+        y para alinearse con resúmenes fiables de la Ley de Protección de Datos Personales de Jordania N.º 24 de 2023 (consentimiento, derechos y transferencias transfronterizas).
+      </p>
+      <p class="muted" style="margin:0">
+        © <span id="year"></span> <strong>Infinite Aura</strong>. Todos los derechos reservados.
+      </p>
+    </div>
+  </div>
+
+<script>
+  // Dynamic year
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Policy sections only (excluding mobile TOC)
+  const policyDetails = Array.from(document.querySelectorAll("details.policy-sec"));
+
+  // Open/close all sections (policy only)
+  function toggleAll(open){
+    policyDetails.forEach(d => d.open = !!open);
+  }
+
+  // Accordion: opening one closes the others
+  let allowMultipleOpen = false; // temporarily changed when opening/closing all
+  policyDetails.forEach(d => {
+    d.addEventListener("toggle", () => {
+      if (!d.open) return;
+      if (allowMultipleOpen) return;
+      policyDetails.forEach(other => {
+        if (other !== d) other.open = false;
+      });
+    });
+  });
+
+  // When clicking "Open all", temporarily disable accordion behavior
+  const _toggleAll = toggleAll;
+  toggleAll = function(open){
+    allowMultipleOpen = true;
+    _toggleAll(open);
+    setTimeout(() => { allowMultipleOpen = false; }, 0);
+  };
+
+  // Highlight active TOC link
+  const tocLinksDesktop = Array.from(document.querySelectorAll("#toc a"));
+  const tocLinksMobile = Array.from(document.querySelectorAll("#tocMobile a"));
+  const allLinks = [...tocLinksDesktop, ...tocLinksMobile];
+  const linkMap = new Map(allLinks.map(a => [a.getAttribute("href"), a]));
+
+  function setActive(id){
+    allLinks.forEach(a => a.classList.remove("active"));
+    const a = linkMap.get("#" + id);
+    if(a) a.classList.add("active");
+    tocLinksDesktop.forEach(x => { if(x.getAttribute("href")==="#" + id) x.classList.add("active"); });
+    tocLinksMobile.forEach(x => { if(x.getAttribute("href")==="#" + id) x.classList.add("active"); });
+  }
+
+  // If a TOC link is clicked: open the section before scrolling
+  allLinks.forEach(a => {
+    a.addEventListener("click", () => {
+      const href = a.getAttribute("href");
+      if(!href || !href.startsWith("#")) return;
+      const id = href.slice(1);
+      const target = document.getElementById(id);
+      if(target && target.matches("details.policy-sec")){
+        target.open = true;
+      }
+    });
+  });
+
+  // Observer on details instead of section
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      setActive(e.target.id);
+    });
+  }, { rootMargin: "-45% 0px -50% 0px", threshold: 0.01 });
+
+  policyDetails.forEach(d => observer.observe(d));
+
+  // Close mobile TOC after click
+  document.querySelectorAll("#tocMobile a").forEach(a=>{
+    a.addEventListener("click", ()=>{
+      const details = document.querySelector("details.tocMobile");
+      if(details) details.open = false;
+    });
+  });
+</script>
+
+</body>
+</html>
